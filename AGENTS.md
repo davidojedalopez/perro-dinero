@@ -21,6 +21,7 @@ Perro Dinero is a Spanish personal-finance static site built with Eleventy, Nunj
 
 ## Agent guidelines
 
+- Use Impeccable for both design proposals and design changes.
 - Prefer small, focused changes and verify with `BANXICO_OFFLINE=true npm run verify` when touching templates, data, styles, scripts, content structure, or root Markdown files.
 - Keep public-facing copy in Spanish (`es-MX`) unless asked otherwise.
 - When drafting, editing, or refining Perro Dinero content, follow `writing-style.md` to preserve David's voice.
